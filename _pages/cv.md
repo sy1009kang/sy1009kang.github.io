@@ -247,6 +247,7 @@ redirect_from:
 <div class="entry">
   <div class="entry-header">
     <h3 class="entry-title">Student Volunteer Chair</h3>
+    <p class="entry-org">IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2026)</p>
     <p class="entry-org">IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2025)</p>
   </div>
 </div>
