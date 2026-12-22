@@ -150,6 +150,18 @@ redirect_from:
 <div class="about-section">
   <h2>🚀 Recent & Upcoming News</h2>
 
+  <div class="news-item">
+      <div class="news-content">
+        <div class="news-header">
+          <span class="news-title"> 🎉 First-Author Paper Accepted to CHI 2027</span>
+          <span class="news-date">Dec 2026</span>
+        </div>
+        <div class="news-desc">
+          What face should your avatar make when you're not there? Our paper, <strong>"Evaluating Facial Expression Generation Strategies for Agentized Self-Avatars in Asynchronous Social VR"</strong>, has been accepted to <strong>ACM CHI 2027</strong>. See you there!
+        </div>
+      </div>
+    </div>
+    
   <div class="news-container">
     <div class="news-item">
       <div class="news-content">
