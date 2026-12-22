@@ -157,7 +157,7 @@ redirect_from:
           <span class="news-date">Dec 2026</span>
         </div>
         <div class="news-desc">
-          What face should your avatar make when you're not there? Our paper, <strong>"Evaluating Facial Expression Generation Strategies for Agentized Self-Avatars in Asynchronous Social VR"</strong>, has been accepted to <strong>ACM CHI 2027</strong>. See you there!
+          Our paper, <strong>"Evaluating Facial Expression Generation Strategies for Agentized Self-Avatars in Asynchronous Social VR"</strong>, has been accepted to <strong>ACM CHI 2027</strong>. See you there!
         </div>
       </div>
     </div>
